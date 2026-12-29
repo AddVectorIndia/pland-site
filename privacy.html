@@ -7,7 +7,7 @@
   <script>try { var t = localStorage.getItem('pland-theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}</script>
   <link rel="preload" as="font" type="font/woff2" href="static/fonts/chewy.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="static/fonts/nunito.woff2" crossorigin>
-  <link rel="stylesheet" href="static/css/site.css?v=667acbb0">
+  <link rel="stylesheet" href="static/css/site.css?v=66e2e34c">
   <link rel="icon" href="data:,">
   <link rel="canonical" href="https://pland.addvector.com/privacy">
   <meta name="description" content="How PlanD collects, uses, and protects your data.">
@@ -31,51 +31,80 @@
   <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8">
 <div class="max-w-2xl mx-auto">
   <h1 class="text-2xl font-bold text-plan-800 mb-1">Privacy Policy</h1>
-  <p class="text-sm text-plan-700 mb-6">Last updated: 2026</p>
+  <p class="text-sm text-plan-700 mb-6">Last updated: 29 December 2026</p>
 
   <div class="space-y-5 text-sm text-plan-700 leading-relaxed">
-    <p>PlanD ("we", "us") is a weekly goal-tracking app operated by ADDVector. This policy explains what information we collect and how it's used.</p>
+    <p>PlanD ("we", "us") is a weekly goal-tracking app for Android, operated by ADDVector. This policy explains what happens to your information when you use the PlanD app and this website.</p>
 
     <div>
-      <h2 class="font-semibold text-plan-800 mb-1">Information we collect</h2>
+      <h2 class="font-semibold text-plan-800 mb-1">The short version</h2>
+      <p>The PlanD app keeps everything on your phone. We don't collect, receive or sell your data. The app has no accounts, no advertising and no analytics or tracking.</p>
+    </div>
+
+    <div>
+      <h2 class="font-semibold text-plan-800 mb-1">What the app stores on your device</h2>
       <ul class="list-disc pl-5 space-y-1">
-        <li><strong>Account info:</strong> your email address, display name, and a securely hashed password (we never store your password in plain text).</li>
-        <li><strong>Google sign-in:</strong> if you use "Continue with Google," we receive your Google account email, name, and a unique account identifier — never your Google password.</li>
-        <li><strong>App data:</strong> the weekly targets, tasks, rewards, punishments, and task-completion history you create while using the app.</li>
-        <li><strong>Session cookies:</strong> a cookie that keeps you signed in. We don't use third-party advertising or tracking cookies.</li>
-        <li><strong>Android local data:</strong> the Android app stores its profile, plans, tasks, and completion history on the device. It does not sync this data automatically, and PlanD disables Android automatic app-data backup. If you choose the one-time web-account migration, the current web service transfers your account data to the app using a short-lived code. The app does not keep an account token or continue syncing afterward.</li>
-        <li><strong>Android backup files:</strong> if you create a backup, the app encrypts it with a passphrase you choose and opens Android's share sheet so you can save it. PlanD does not receive the file or passphrase, and a forgotten passphrase cannot be recovered.</li>
+        <li><strong>Profile:</strong> the name, and the optional email address, that you enter.</li>
+        <li><strong>Plans:</strong> your weekly targets, tasks and their times, rewards and consequences, and your task check-ins.</li>
+        <li><strong>Settings:</strong> your reminder, sound and colour-theme choices.</li>
       </ul>
+      <p class="mt-2">This information is stored only inside the app on your device. The app does not send it to us or to anyone else, and it does not sync. PlanD turns off Android's automatic app backup, so this data isn't copied into your Google account backup either.</p>
     </div>
 
     <div>
-      <h2 class="font-semibold text-plan-800 mb-1">How we use it</h2>
-      <p>Solely to operate the app: authenticating web accounts, saving and displaying web-based weekly plans, emailing one-time sign-in codes, and computing highlights. When you use AI task autofill on the web app, the text you submit is sent to an AI service provider to generate a task list. Android AI task autofill is not included. We do not sell your data or share it with advertisers.</p>
+      <h2 class="font-semibold text-plan-800 mb-1">Reminders</h2>
+      <p>Task reminders are scheduled on your device as Android notifications, and spoken reminders use your device's text-to-speech engine. You can turn off PlanD notifications in Android settings at any time.</p>
     </div>
 
     <div>
-      <h2 class="font-semibold text-plan-800 mb-1">Third-party services</h2>
-      <p>We rely on providers for optional Google sign-in, email delivery, hosting, and web AI task autofill. The AI provider receives the text submitted for that feature. Each provider only receives information needed to perform its function. The hosting and email provider details are not specified in this policy; contact us for current provider information.</p>
+      <h2 class="font-semibold text-plan-800 mb-1">Backup files</h2>
+      <p>If you create a backup, the app encrypts it (AES-256-GCM, with a key derived from a passphrase you choose) and opens Android's share sheet so you can save it wherever you like. We never receive the file or the passphrase, and a forgotten passphrase can't be recovered. If you save the file to another service, such as a cloud drive, that service's privacy policy applies to the file.</p>
+    </div>
+
+    <div>
+      <h2 class="font-semibold text-plan-800 mb-1">The former PlanD website</h2>
+      <p>Until 29 December 2026, PlanD also ran as a website at pland.addvector.com, with user accounts. For those accounts we held the email address, display name, time zone, a securely hashed password or a Google sign-in identifier, related sign-in records, and the plans, tasks and check-in history created on the website.</p>
+      <p class="mt-2">The website has been shut down and its server deleted. ADDVector keeps a private backup copy of that data so the online service can be restored in the future. We don't use this copy for anything else, and we don't share or sell it. To have your former web account deleted from the backup, contact us using the details below.</p>
+    </div>
+
+    <div>
+      <h2 class="font-semibold text-plan-800 mb-1">This website</h2>
+      <p>pland.addvector.com is now a simple information website hosted on GitHub Pages. It doesn't use cookies, analytics or sign-in. GitHub may process technical information, such as your IP address, to deliver the pages; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" class="text-plan-600 hover:underline" target="_blank" rel="noopener noreferrer">GitHub Privacy Statement</a>.</p>
+    </div>
+
+    <div>
+      <h2 class="font-semibold text-plan-800 mb-1">Third parties</h2>
+      <p>No third-party service receives your PlanD data from the app. PlanD is distributed through Google Play, which handles downloads and updates under Google's own privacy policy.</p>
+    </div>
+
+    <div>
+      <h2 class="font-semibold text-plan-800 mb-1">Contacting us</h2>
+      <p>The app doesn't include AI features. If you email us, for example to ask for help filling in your tasks, we use what you send only to respond to your request. This may include using an AI service to draft a task list for you.</p>
     </div>
 
     <div>
       <h2 class="font-semibold text-plan-800 mb-1">Children's use</h2>
-      <p>PlanD's task-tracking concept is well suited to family and kids' routines, but accounts are intended to be created and managed by a parent or guardian. If a child's account information was provided to us without appropriate parental consent, please contact us and we will delete it.</p>
+      <p>PlanD is well suited to family and kids' routines. The app has no accounts and doesn't collect personal information from anyone, including children. A parent or guardian should set up and manage PlanD on a child's device.</p>
     </div>
 
     <div>
-      <h2 class="font-semibold text-plan-800 mb-1">Data retention &amp; deletion</h2>
-      <p>Web-account data is kept as long as the account is active. Android local data can be erased from the app's Settings; deleting a web account does not erase a separate local Android copy or an exported backup file. To request deletion of a web account and its server data, contact us using the details below.</p>
+      <h2 class="font-semibold text-plan-800 mb-1">Deleting your data</h2>
+      <p>To delete everything PlanD stores on a device, use <strong>Erase local data</strong> in Profile &amp; settings, or uninstall the app. Backup files you have saved are not affected and must be deleted from wherever you saved them. To delete a former web account, contact us.</p>
     </div>
 
     <div>
       <h2 class="font-semibold text-plan-800 mb-1">Security</h2>
-      <p>Passwords are hashed (never stored in plain text), traffic is encrypted with HTTPS, and one-time login codes expire after a short window.</p>
+      <p>Data on your device is protected by Android's app sandbox, and backup files are encrypted as described above. Passwords for the former website were stored only as secure hashes, never in plain text.</p>
+    </div>
+
+    <div>
+      <h2 class="font-semibold text-plan-800 mb-1">Changes to this policy</h2>
+      <p>If anything here changes, we'll update this page and the date at the top. If the online service returns, this policy will be updated before it starts.</p>
     </div>
 
     <div>
       <h2 class="font-semibold text-plan-800 mb-1">Contact</h2>
-      <p>Questions about this policy can be sent to ADDVector at <a href="https://www.addvector.com" class="text-plan-600 hover:underline" target="_blank" rel="noopener noreferrer">www.addvector.com</a>.</p>
+      <p>Questions about this policy, or deletion requests, can be sent to ADDVector at <a href="https://www.addvector.com" class="text-plan-600 hover:underline" target="_blank" rel="noopener noreferrer">www.addvector.com</a>.</p>
     </div>
   </div>
 </div>
